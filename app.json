@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Project1",
+    "slug": "project1-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.project1.mobile"
+    },
+    "android": {
+      "package": "com.project1.mobile"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
